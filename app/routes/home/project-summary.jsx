@@ -28,6 +28,7 @@ export function ProjectSummary({
   model,
   buttonText,
   buttonLink,
+  buttons,
   alternate,
   ...rest
 }) {
@@ -40,6 +41,7 @@ export function ProjectSummary({
   const isMobile = width <= media.tablet;
   const svgOpacity = theme === 'light' ? 0.7 : 1;
   const indexText = index < 10 ? `0${index}` : index;
+  const projectButtons = buttons || [{ label: buttonText, href: buttonLink }];
   const phoneSizes = `(max-width: ${media.tablet}px) 30vw, 20vw`;
   const laptopSizes = `(max-width: ${media.tablet}px) 80vw, 40vw`;
 
@@ -89,10 +91,12 @@ export function ProjectSummary({
         <Text className={styles.description} data-visible={visible} as="p">
           {description}
         </Text>
-        <div className={styles.button} data-visible={visible}>
-          <Button iconHoverShift href={buttonLink} iconEnd="arrow-right">
-            {buttonText}
-          </Button>
+        <div className={styles.buttonGroup} data-visible={visible}>
+          {projectButtons.map(({ label, href }) => (
+            <Button key={label} iconHoverShift href={href} iconEnd="arrow-right">
+              {label}
+            </Button>
+          ))}
         </div>
       </div>
     );
@@ -169,6 +173,21 @@ export function ProjectSummary({
               )}
             </div>
           </>
+        )}
+        {model.type === 'screenshots' && (
+          <div className={styles.screenshotStage}>
+            {model.previews.map(({ src, alt }, index) => (
+              <img
+                key={src}
+                className={styles.screenshot}
+                data-position={index}
+                src={src}
+                alt={alt}
+                loading="lazy"
+                decoding="async"
+              />
+            ))}
+          </div>
         )}
       </div>
     );

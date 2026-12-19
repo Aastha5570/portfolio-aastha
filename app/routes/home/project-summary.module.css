@@ -139,6 +139,46 @@
   }
 }
 
+.screenshotStage {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 1.35;
+  justify-self: center;
+
+  @media (--mediaTablet) {
+    max-width: 420px;
+    aspect-ratio: 1.15;
+  }
+}
+
+.screenshot {
+  position: absolute;
+  top: 0;
+  display: block;
+  width: 27%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 22%);
+
+  &[data-position='0'] {
+    left: 0;
+  }
+
+  &[data-position='1'] {
+    left: 36.5%;
+    top: 12%;
+  }
+
+  &[data-position='2'] {
+    right: 0;
+  }
+
+  @media (--mediaTablet) {
+    border-radius: 12px;
+  }
+}
+
 .loader {
   opacity: 0;
   transition: opacity 400ms ease 1000ms;
@@ -257,7 +297,10 @@
   }
 }
 
-.button {
+.buttonGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spaceM);
   transition-property: opacity;
   transition-timing-function: var(--bezierFastoutSlowin);
   transition-duration: var(--durationXL);

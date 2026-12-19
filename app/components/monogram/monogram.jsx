@@ -18,7 +18,10 @@ export const Monogram = forwardRef(({ highlight, className, ...props }, ref) => 
     >
       <defs>
         <clipPath id={clipId}>
-          <path d="M0 0h6.5a6 6 0 0 1 5.2 3.1L19.4 17l4-9L19 0h6.5a6 6 0 0 1 5.2 3.1L39.5 19 35 29 24.5 10 16 29 0 0Zm46.7 2.8A2 2 0 0 0 45 0h-7l5.5 10 3.2-7.2Z" />
+          <path
+            fillRule="evenodd"
+            d="M1 29 12.5 2.5A4 4 0 0 1 16.2 0h8.5a4 4 0 0 1 3.7 2.5L46 29H36l-4.2-9h-16l-4 9H1Zm17-17h11L23.5 4 18 12Z"
+          />
         </clipPath>
       </defs>
       <rect clipPath={`url(#${clipId})`} width="100%" height="100%" />

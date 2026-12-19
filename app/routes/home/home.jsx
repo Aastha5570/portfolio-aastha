@@ -7,9 +7,9 @@ import gamestackTexture from '~/assets/gamestack-login.jpg';
 import sliceTextureLarge from '~/assets/slice-app-large.jpg';
 import sliceTexturePlaceholder from '~/assets/slice-app-placeholder.jpg';
 import sliceTexture from '~/assets/slice-app.jpg';
-import sprTextureLarge from '~/assets/spr-lesson-builder-dark-large.jpg';
-import sprTexturePlaceholder from '~/assets/spr-lesson-builder-dark-placeholder.jpg';
-import sprTexture from '~/assets/spr-lesson-builder-dark.jpg';
+import eduablePreviewOne from '~/assets/eduable-preview-1.png';
+import eduablePreviewTwo from '~/assets/eduable-preview-2.png';
+import eduablePreviewThree from '~/assets/eduable-preview-3.png';
 import { Footer } from '~/components/footer';
 import { baseMeta } from '~/utils/meta';
 import { Intro } from './intro';
@@ -104,17 +104,23 @@ export const Home = () => {
         visible={visibleSections.includes(projectOne.current)}
         index={1}
         title="Designing the future of education"
-        description="Designing a platform to help educators build better online courseware"
-        buttonText="View project"
-        buttonLink="/projects/smart-sparrow"
+        description="Designing accessible learning experiences for students of all abilities."
+        buttons={[
+          {
+            label: 'Download APK',
+            href: 'https://drive.google.com/file/d/14EyWhuT8xooYpg_tK3obI7qWQ3YSqgC9/view?pli=1',
+          },
+          {
+            label: 'GitHub repository',
+            href: 'https://github.com/Aastha5570/EduAble-flutter.git',
+          },
+        ]}
         model={{
-          type: 'laptop',
-          alt: 'Smart Sparrow lesson builder',
-          textures: [
-            {
-              srcSet: `${sprTexture} 1280w, ${sprTextureLarge} 2560w`,
-              placeholder: sprTexturePlaceholder,
-            },
+          type: 'screenshots',
+          previews: [
+            { src: eduablePreviewOne, alt: 'EduAble inclusive learning welcome screen' },
+            { src: eduablePreviewTwo, alt: 'EduAble learning features overview' },
+            { src: eduablePreviewThree, alt: 'EduAble activity selection screen' },
           ],
         }}
       />
