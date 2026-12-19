@@ -1,9 +1,9 @@
 {
   "name": "portfolio",
-  "homepage": "https://hamishw.com",
-  "description": "Portfolio site for Hamish Williams",
-  "repository": "https://github.com/HamishMW/portfolio.git",
-  "author": "Hamish Williams",
+  "homepage": "https://aasthagupta.com",
+  "description": "Portfolio site for Aastha Gupta",
+  "repository": "https://github.com/AasthaGupta/portfolio.git",
+  "author": "Aastha Gupta",
   "sideEffects": false,
   "type": "module",
   "scripts": {
@@ -29,6 +29,7 @@
     "react-dom": "^18.2.0",
     "rehype-img-size": "^1.0.1",
     "rehype-slug": "^6.0.0",
+    "remix": "^2.17.5",
     "three": "^0.161.0",
     "three-stdlib": "^2.29.4"
   },

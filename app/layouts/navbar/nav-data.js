@@ -1,5 +1,3 @@
-import config from '~/config.json';
-
 export const navLinks = [
   {
     label: 'Projects',
@@ -21,18 +19,13 @@ export const navLinks = [
 
 export const socialLinks = [
   {
-    label: 'Bluesky',
-    url: `https://bsky.app/profile/${config.bluesky}`,
-    icon: 'bluesky',
-  },
-  {
-    label: 'Figma',
-    url: `https://www.figma.com/${config.figma}`,
-    icon: 'figma',
-  },
-  {
-    label: 'Github',
-    url: `https://github.com/${config.github}`,
+    label: 'GitHub',
+    url: 'https://github.com/Aastha5570',
     icon: 'github',
+  },
+  {
+    label: 'LinkedIn',
+    url: 'https://www.linkedin.com/in/aastha-gupta-438410315/',
+    icon: 'linkedin',
   },
 ];

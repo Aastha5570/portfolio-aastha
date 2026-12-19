@@ -8,9 +8,9 @@ and graphic assets behind this site humanstxt.org.
 
 _______________________________________________________________________________
 
-DESIGNER | デザイナー
+DESIGNER
 
-Hamish Williams
+Aastha Gupta
 Hand crafted design & web development
 
 Design tools:
@@ -18,12 +18,12 @@ Figma
 Photoshop
 Blender
 
-twitter.com/hamishmw
-github.com/hamishmw
+LinkedIn: linkedin.com/in/aastha-gupta-438410315
+GitHub: github.com/Aastha5570
 
 _______________________________________________________________________________
 
-TECHNOLOGY | テクノロジー
+TECHNOLOGY
 
 React
 Remix
@@ -32,7 +32,7 @@ Framer Motion
 
 _______________________________________________________________________________
 
-FONTS | フォント
+FONTS
 
 Gotham
 IPA Gothic Regular
