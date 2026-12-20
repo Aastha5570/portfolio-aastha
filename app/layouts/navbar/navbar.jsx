@@ -1,3 +1,4 @@
+import { Button } from '~/components/button';
 import { Icon } from '~/components/icon';
 import { Monogram } from '~/components/monogram';
 import { useTheme } from '~/components/theme-provider';
@@ -200,6 +201,14 @@ export const Navbar = () => {
         )}
       </Transition>
       {!isMobile && <ThemeToggle data-navbar-item />}
+      <Button
+        className={styles.resumeButton}
+        href="/Aastha_Gupta_Resume.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Resume
+      </Button>
     </header>
   );
 };

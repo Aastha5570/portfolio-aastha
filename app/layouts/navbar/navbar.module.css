@@ -35,6 +35,13 @@
     }
   }
 
+  .resumeButton {
+    position: fixed;
+    top: var(--spaceOuter);
+    right: var(--spaceOuter);
+    z-index: var(--zIndex5);
+  }
+
   .nav {
     display: flex;
     flex-direction: column;
