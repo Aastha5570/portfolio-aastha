@@ -1,4 +1,12 @@
 {
+  "email": {
+    "width": 24,
+    "height": 24
+  },
+  "phone": {
+    "width": 24,
+    "height": 24
+  },
   "send": {
     "width": 24,
     "height": 24

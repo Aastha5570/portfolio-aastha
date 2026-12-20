@@ -1,12 +1,5 @@
-import gamestackTexture2Large from '~/assets/gamestack-list-large.jpg';
-import gamestackTexture2Placeholder from '~/assets/gamestack-list-placeholder.jpg';
-import gamestackTexture2 from '~/assets/gamestack-list.jpg';
-import gamestackTextureLarge from '~/assets/gamestack-login-large.jpg';
-import gamestackTexturePlaceholder from '~/assets/gamestack-login-placeholder.jpg';
-import gamestackTexture from '~/assets/gamestack-login.jpg';
-import sliceTextureLarge from '~/assets/slice-app-large.jpg';
-import sliceTexturePlaceholder from '~/assets/slice-app-placeholder.jpg';
-import sliceTexture from '~/assets/slice-app.jpg';
+import moodmateTexture from '~/assets/moodmate-dashboard.png';
+import showtimeTexture from '~/assets/showtime-home.png';
 import eduablePreviewOne from '~/assets/eduable-preview-1.png';
 import eduablePreviewTwo from '~/assets/eduable-preview-2.png';
 import eduablePreviewThree from '~/assets/eduable-preview-3.png';
@@ -103,8 +96,37 @@ export const Home = () => {
         sectionRef={projectOne}
         visible={visibleSections.includes(projectOne.current)}
         index={1}
+        title="MoodMate — Mental Health Tracker"
+        description="A mental health tracker designed to support daily mood check-ins and personal wellbeing."
+        buttons={[
+          {
+            label: 'Visit website',
+            href: 'https://mood-mate-plum.vercel.app/',
+          },
+          {
+            label: 'GitHub repository',
+            href: 'https://github.com/Aastha5570/MoodMate.git',
+          },
+        ]}
+        model={{
+          type: 'laptop',
+          alt: 'MoodMate mental health tracker dashboard displayed on a laptop',
+          textures: [
+            {
+              srcSet: `${moodmateTexture} 1668w`,
+              placeholder: moodmateTexture,
+            },
+          ],
+        }}
+      />
+      <ProjectSummary
+        id="project-2"
+        alternate
+        sectionRef={projectTwo}
+        visible={visibleSections.includes(projectTwo.current)}
+        index={2}
         title="Designing the future of education"
-        description="Designing accessible learning experiences for students of all abilities."
+        description="A Flutter-based app designed to make learning accessible for students of all abilities."
         buttons={[
           {
             label: 'Download APK',
@@ -125,46 +147,25 @@ export const Home = () => {
         }}
       />
       <ProjectSummary
-        id="project-2"
-        alternate
-        sectionRef={projectTwo}
-        visible={visibleSections.includes(projectTwo.current)}
-        index={2}
-        title="Video game progress tracking"
-        description="Design and development for a video game tracking app built in React Native"
-        buttonText="View website"
-        buttonLink="/"
-        model={{
-          type: 'phone',
-          alt: 'App login screen',
-          textures: [
-            {
-              srcSet: `${gamestackTexture} 375w, ${gamestackTextureLarge} 750w`,
-              placeholder: gamestackTexturePlaceholder,
-            },
-            {
-              srcSet: `${gamestackTexture2} 375w, ${gamestackTexture2Large} 750w`,
-              placeholder: gamestackTexture2Placeholder,
-            },
-          ],
-        }}
-      />
-      <ProjectSummary
         id="project-3"
         sectionRef={projectThree}
         visible={visibleSections.includes(projectThree.current)}
         index={3}
-        title="Biomedical image collaboration"
-        description="Increasing the amount of collaboration in Slice, an app for biomedical imaging"
-        buttonText="View project"
-        buttonLink="/projects/slice"
+        title="Showtime — Bringing the Big Screen Experience Online."
+        description="A BookMyShow-inspired movie booking app built with Java, Spring Boot, and Docker."
+        buttons={[
+          {
+            label: 'GitHub repository',
+            href: 'https://github.com/Aastha5570/showtime.git',
+          },
+        ]}
         model={{
           type: 'laptop',
-          alt: 'Annotating a biomedical image in the Slice app',
+          alt: 'Showtime movie booking website displayed on a laptop',
           textures: [
             {
-              srcSet: `${sliceTexture} 800w, ${sliceTextureLarge} 1920w`,
-              placeholder: sliceTexturePlaceholder,
+              srcSet: `${showtimeTexture} 1680w`,
+              placeholder: showtimeTexture,
             },
           ],
         }}
