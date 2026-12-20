@@ -26,6 +26,7 @@ export default defineConfig({
       providerImportSource: '@mdx-js/react',
     }),
     remix({
+      serverPlatform: 'node',
       routes(defineRoutes) {
         return defineRoutes(route => {
           route('/', 'routes/home/route.js', { index: true });
