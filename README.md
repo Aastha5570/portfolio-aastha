@@ -1,51 +1,37 @@
-<p align="center">
-  <img src="/public/favicon.svg" width="50" alt="Logo" />
-</p>
-<h1 align="center">Personal portfolio</h1>
+# Hi, I'm Aastha
 
+### Computer Engineering Student | Developer | NASA Space Apps Challenge Global Finalist
 
-## Install & run
+I'm a Computer Engineering student interested in software development, problem-solving, and emerging technologies.
 
-Make sure you have nodejs `19.9.0` or higher and npm `9.6.3` or higher installed. Install dependencies with:
+I believe in building meaningful solutions, exploring new technologies, and continuously improving through practical experience.
 
-```bash
-npm install
-```
+### About Me
 
-Once it's done start up a local server with:
+- Computer Engineering Student
+- NASA Space Apps Challenge Global Finalist
+- Secured 3rd Rank in First Year B.E. with a 9.31 CGPA and 9.3 overall
+- Interested in Full-Stack Development and Software Engineering
+- Strong in analytical thinking and problem-solving
+- Experienced in teamwork, leadership, and technical competitions
+- Focused on continuous learning and professional growth
 
-```bash
-npm run dev
-```
+### Technical Interests
 
-To view the components storybook:
+- Java Developer
+- Full-Stack Development
+- Software Engineering
+- Web Technologies
+- Problem Solving
+- Emerging Technologies
 
-```bash
-npm run dev:storybook
-```
+### Beyond the Code
 
-## Deployment
+- Exploring new technologies
+- Participating in hackathons and technical competitions
+- Learning through challenges and experimentation
+- Developing technical and professional skills
 
-I've set up the site using Cloudflare for hosting. Deploy the site to Cloudflare Pages:
+### My Philosophy
 
-```bash
-npm run deploy
-```
-
-## Copyright
-
-This repository and its contents are not licensed for reuse, modification, or redistribution. All rights reserved.
-
-## FAQs
-
-<details>
-  <summary>How do I change the color on the <code>DisplacementSphere</code> (blobby rotating thing in the background).</summary>
-  
-  You'll need to edit the fragment shader for the effect you want.
-</details>
-
-<details>
-  <summary>How do I get the contact form to work?</summary>
-  
-  The contact page lists Aastha's phone number, email address, GitHub profile, and LinkedIn profile.
-</details>
+"I believe in meaningful commits, not a green contribution graph."
