@@ -8,7 +8,7 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://aasthagupta.com/articles/</loc>
+    <loc>https://aasthagupta.com/achievements/</loc>
     <changefreq>monthly</changefreq>
   </url>
   <url>
@@ -25,14 +25,6 @@
   </url>
   <url>
     <loc>https://aasthagupta.com/projects/volkihar-knight/</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://aasthagupta.com/articles/hello-world</loc>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
-    <loc>https://aasthagupta.com/articles/modern-styling-in-react</loc>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>

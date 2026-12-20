@@ -8,8 +8,8 @@ export const navLinks = [
     pathname: '/#details',
   },
   {
-    label: 'Articles',
-    pathname: '/articles',
+    label: 'Achievements',
+    pathname: '/achievements',
   },
   {
     label: 'Contact',

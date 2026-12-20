@@ -1,0 +1,12 @@
+.achievements {
+  min-height: 100vh;
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  padding: var(--space5XL) var(--spaceL);
+}
+
+.title {
+  width: 100%;
+  max-width: var(--maxWidthS);
+}
